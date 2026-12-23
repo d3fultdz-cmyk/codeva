@@ -53,7 +53,7 @@ html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!
 </style>
 </head>
 <body>
-<script>try{if(!sessionStorage.getItem("intro")&&!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("intro")}catch(e){}</script>
+<script>try{if(!matchMedia("(prefers-reduced-motion:reduce)").matches)document.documentElement.classList.add("intro")}catch(e){}</script>
 <div id="intro" aria-hidden="true"><svg class="lgo" viewBox="0 0 600 140" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><linearGradient id="igr" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="140"><stop stop-color="#e3d2ff"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><g stroke="url(#igr)">
 <path class="lt c" style="--i:0" pathLength="1" d="M88.3 41.7A40 40 0 1 0 88.3 98.3"/>
 <circle class="lt x" style="--i:1" pathLength="1" cx="150" cy="70" r="40" transform="rotate(-90 150 70)"/>
@@ -508,7 +508,7 @@ $('tel').addEventListener('input',()=>{const v=$('tel').value.trim();if(/^(\+|00
   const m=CC.filter(c=>d.startsWith(c[1])).sort((a,b)=>b[1].length-a[1].length||pr.includes(b[0])-pr.includes(a[0]))[0];if(m&&d.length>=m[1].length+4){cc=m;$('tel').value=d.slice(m[1].length);ccshow()}}telv()});
 
 // مقدمة، ضوء الماوس، أزرار مغناطيسية، بطاقات ثلاثية الأبعاد، كود يُكتب أمام الزائر
-{const it=$('intro');if(calm||sessionStorage0()){it.remove();document.documentElement.classList.remove('intro')}else{document.body.style.overflow='hidden';const T=[];const end=()=>{T.forEach(clearTimeout);it.classList.add('s2','s3','s4','go');document.body.style.overflow='';document.documentElement.classList.remove('intro');window.lenis?.start();setTimeout(()=>it.remove(),1300)};
+{const it=$('intro');if(calm){it.remove();document.documentElement.classList.remove('intro')}else{document.body.style.overflow='hidden';const T=[];const end=()=>{T.forEach(clearTimeout);it.classList.add('s2','s3','s4','go');document.body.style.overflow='';document.documentElement.classList.remove('intro');window.lenis?.start();setTimeout(()=>it.remove(),1300)};
  T.push(setTimeout(()=>it.classList.add('s2'),1150),setTimeout(()=>it.classList.add('s3'),2050),setTimeout(()=>it.classList.add('s4'),2800),setTimeout(end,3900));it.onclick=end}}
 function sessionStorage0(){try{const v=sessionStorage.getItem('intro');sessionStorage.setItem('intro','1');return !!v}catch{return false}}
 if(!calm&&matchMedia('(hover:hover) and (pointer:fine)').matches){
